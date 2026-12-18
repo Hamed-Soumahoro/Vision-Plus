@@ -1,0 +1,11 @@
+{
+  "name": "vision-plus",
+  "version": "0.1.0",
+  "description": "Prototype web d'assistance visuelle (zoom, contraste, préréglages) pour la dégénérescence maculaire liée à l'âge.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "start": "python3 -m http.server 8000"
+  },
+  "license": "MIT"
+}

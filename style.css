@@ -1,0 +1,16 @@
+:root { color-scheme: dark; --bg: #000; --fg: #fff; --accent: #ffd400; --muted: #bbb; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 1.25rem/1.5 system-ui, sans-serif; }
+header, footer { padding: 1rem 1.25rem; }
+h1 { margin: 0; color: var(--accent); font-size: 2rem; }
+main { display: grid; gap: 1.25rem; padding: 0 1.25rem 1.25rem; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
+canvas { width: 100%; height: auto; border: 3px solid var(--accent); background: #111; }
+.controls { display: grid; gap: 0.5rem; align-content: start; }
+.row { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; }
+label { font-weight: 600; }
+button, select { font: inherit; padding: 0.75rem 1rem; color: #000; background: var(--accent); border: 2px solid var(--fg); border-radius: 8px; cursor: pointer; }
+button[aria-pressed="true"] { background: var(--fg); }
+input[type="range"] { width: 100%; height: 2rem; accent-color: var(--accent); }
+input[type="checkbox"] { width: 1.4rem; height: 1.4rem; accent-color: var(--accent); }
+:focus-visible { outline: 4px solid #4da3ff; outline-offset: 2px; }
+footer p, #status { color: var(--muted); font-size: 1rem; }
